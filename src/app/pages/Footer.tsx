@@ -1,5 +1,5 @@
 // src/components/Footer.tsx
-import { useState } from "react"; // Kept for potential future use, though not used here
+// import { useState } from "react"; // Kept for potential future use, though not used here
 import { DIcons } from "dicons";
 import ThemeToggle from "@/components/ui/ThemeToggle"; // Assuming this is your theme toggle component
 

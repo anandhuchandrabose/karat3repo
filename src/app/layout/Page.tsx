@@ -65,13 +65,3 @@ function Page() {
 export default Page;
 
 // CSS in globals.css
-const glitchAnimation = `
-  @keyframes glitch {
-    0% { transform: translate(0); }
-    20% { transform: translate(-3px, 3px); }
-    40% { transform: translate(-3px, -3px); }
-    60% { transform: translate(3px, 3px); }
-    80% { transform: translate(3px, -3px); }
-    100% { transform: translate(0); }
-  }
-`;

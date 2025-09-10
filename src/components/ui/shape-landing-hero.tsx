@@ -1,10 +1,10 @@
 "use client";
 
-import { motion, useMotionValue, useTransform, animate } from "framer-motion";
+import { motion } from "framer-motion";
 import { Circle } from "lucide-react";
-import { useEffect, useState } from "react";
+// import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
-import { Header1 } from "./header";
+// import { Header1 } from "./header";
 
 
 function ElegantShape({
